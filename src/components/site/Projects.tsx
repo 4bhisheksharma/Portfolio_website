@@ -281,6 +281,21 @@ export function Projects() {
               </button>
             </div>
           )}
+
+          <FadeIn className="mt-16 sm:mt-20">
+            <p className="max-w-xl text-lg leading-relaxed text-muted-foreground">
+              <a
+                href="https://www.usethisweb.com/"
+                target="_blank"
+                rel="noopener"
+                className="group/link inline-flex items-center gap-1 font-medium text-foreground"
+              >
+                <span className="link-underline">Use This Web</span>
+                <ArrowUpRight className="h-4 w-4 text-primary transition-transform duration-300 group-hover/link:-translate-y-px group-hover/link:translate-x-px" />
+              </a>{" "}
+              collects my apps, web tools and small games in one place.
+            </p>
+          </FadeIn>
         </div>
       </div>
     </section>
